@@ -1,0 +1,326 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  position: relative;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: #f3f4f6;
+}
+.header {
+  background-image: url("background-image.png");
+  height: 200px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: flex-start;
+  vertical-align: middle;
+  padding-top: 0;
+  z-index: 0;
+}
+.header h2 {
+  margin-right: 15px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  font-family: "Inter", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  color: aliceblue;
+}
+.header div {
+  margin-top: 45px;
+  margin-bottom: 40px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+  color: white;
+  background-color: rgb(31, 29, 29);
+  padding: 4px 8px;
+  border-radius: 15px;
+}
+
+.card {
+  background-color: white;
+  height: 490px;
+  /* width: 500px; */
+  /* border: 1px solid black; */
+  z-index: 1;
+  position: absolute;
+  top: 110px;
+  right: 40px;
+  left: 40px;
+  bottom: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 21px;
+}
+.left-section {
+  background-color: #e5e7eb;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  padding: 30px;
+}
+.right-section {
+  background-color: white;
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 20px;
+  padding: 30px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  /* padding-bottom: 20px; */
+}
+.product {
+  /* padding: 8px 20px; */
+  border: 1px solid rgb(180, 180, 180);
+  border-radius: 10px;
+  margin-right: 20px;
+  background-color: white;
+  height: 75px;
+  width: 75px;
+  display: grid;
+  place-content: center;
+}
+.product .mobile {
+  height: 55px;
+}
+.details {
+  width: 400px;
+}
+.product-name,
+.price {
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+  margin-bottom: 4px;
+}
+.product-color,
+.product-quantity {
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  color: #394150;
+  font-weight: 500;
+}
+.product-quantity {
+  margin-top: 20px;
+}
+
+.product .watch {
+  height: 40px;
+}
+
+.product .laptop {
+  width: 60px;
+}
+.row3 {
+  border-bottom: 1px solid #d2d5da;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.coupon-apply {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+.input-coupon {
+  padding: 10px 10px;
+  width: 390px;
+  font-size: 16px;
+  /* outline: none; */
+  border: none;
+  box-shadow: 0px 0px 2px rgba(00, 00, 00, 0.6);
+  border-radius: 4px;
+  margin-right: 8px;
+  color: #1d1d1f;
+}
+.apply-button {
+  padding: 11px 8px;
+  font-size: 16px;
+  width: 140px;
+  font-weight: 600;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  background-color: #1d1d1f;
+  font-family: "Inter", sans-serif;
+  cursor: pointer;
+}
+
+.sub-total,
+.tax,
+.total {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  margin-top: 10px;
+  justify-content: space-between;
+  color: #394150;
+}
+.total {
+  color: black;
+  margin-bottom: 0;
+}
+
+.heading-right {
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+  color: rgb(31, 29, 29);
+  margin-bottom: 35px;
+}
+.input-field,
+.inline {
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  color: #394150;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 10px;
+}
+.inline {
+  display: inline-block;
+}
+.continue-button {
+  display: block;
+}
+
+.full-name,
+.email {
+  display: block;
+}
+
+.country-postal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.country-postal > div {
+  display: flex;
+  flex-direction: column;
+}
+.select-country {
+  margin-right: 20px;
+}
+
+.full-name,
+.email {
+  width: 96%;
+  padding: 10px 10px;
+  font-size: 16px;
+  /* outline: none; */
+  border: none;
+  box-shadow: 0px 0px 2px rgba(00, 00, 00, 0.6);
+  border-radius: 4px;
+  color: #1d1d1f;
+  background-color: #e5e7eb;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+.select-country,
+.postal-code {
+  padding: 10px 10px;
+  font-size: 16px;
+  /* outline: none; */
+  border: none;
+  box-shadow: 0px 0px 2px rgba(00, 00, 00, 0.6);
+  border-radius: 4px;
+  color: #1d1d1f;
+  background-color: #e5e7eb;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+.continue-button {
+  width: 100%;
+  padding: 12px 10px;
+  border: none;
+  background-color: #1d1d1f;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .card {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    height: 490px;
+    /* width: 500px; */
+    /* border: 1px solid black; */
+    z-index: 1;
+    position: absolute;
+    top: 110px;
+    right: 20px;
+    left: 20px;
+    bottom: 20px;
+    border-radius: 21px;
+  }
+  .left-section {
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 0;
+  }
+  .right-section {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+  }
+  .postal-code {
+    width: 130px;
+  }
+  .select-country {
+    width: 150px;
+  }
+  .header {
+    background-size: 100% 500px;
+  }
+  .input-coupon {
+    padding: 10px 10px;
+    width: 150px;
+    font-size: 16px;
+    /* outline: none; */
+    border: none;
+    box-shadow: 0px 0px 2px rgba(00, 00, 00, 0.6);
+    border-radius: 4px;
+    margin-right: 8px;
+    color: #1d1d1f;
+  }
+  .product {
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 10px;
+    margin-right: 20px;
+    background-color: white;
+    height: 75px;
+    width: 75px;
+    display: grid;
+    place-content: center;
+    padding: 10px 30px;
+  }
+  .box {
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 10px;
+    margin-right: 20px;
+    background-color: white;
+    height: 75px;
+    width: 75px;
+    display: grid;
+    place-content: center;
+    padding: 10px 15px;
+  }
+}

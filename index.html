@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <h2>Checkout</h2>
+      <div>3 ITEMS</div>
+    </div>
+    <div class="card">
+      <div class="left-section">
+        <div class="product-card">
+          <div class="product">
+            <img src="Gold.png" alt="" class="mobile" />
+          </div>
+          <div class="details">
+            <p class="product-name">iPhone 12 Pro</p>
+            <p class="product-color">Golden</p>
+            <p class="product-quantity">1x</p>
+          </div>
+          <p class="price">$999.00</p>
+        </div>
+        <div class="product-card">
+          <div class="product">
+            <img src="Apple-watch.png" alt="" class="watch" />
+          </div>
+          <div class="details">
+            <p class="product-name">Apple Watch</p>
+            <p class="product-color">Blue</p>
+            <p class="product-quantity">1x</p>
+          </div>
+          <p class="price">$399.00</p>
+        </div>
+        <div class="product-card row3">
+          <div class="product box">
+            <img src="iMac.png" alt="" class="laptop" />
+          </div>
+          <div class="details">
+            <p class="product-name">iMac</p>
+            <p class="product-color">Green</p>
+            <p class="product-quantity">1x</p>
+          </div>
+          <p class="price">$1199.00</p>
+        </div>
+        <div class="coupon-apply">
+          <input
+            type="text"
+            class="input-coupon"
+            placeholder="Enter coupon code"
+          />
+          <button class="apply-button">Apply Coupon</button>
+        </div>
+        <div class="sub-total">
+          <p>Sub total</p>
+          <p>$2597.00</p>
+        </div>
+        <div class="tax">
+          <p>Tax</p>
+          <p>$623.28</p>
+        </div>
+        <div class="total">
+          <p>Total</p>
+          <p>$3220.28</p>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <p class="heading-right">Content Information</p>
+        <label class="input-field">First & Last name</label>
+        <input
+          type="text"
+          placeholder="Enter first & last name"
+          class="full-name"
+        />
+        <label class="input-field">Email Address</label>
+        <input type="email" placeholder="Enter email address" class="email" />
+        <div class="country-postal">
+          <div>
+            <label class="inline">Country</label>
+            <select class="select-country">
+              <option value="">Finland</option>
+              <option value="">Nepal</option>
+            </select>
+          </div>
+          <div>
+            <label class="inline">Postal code</label>
+            <input type="number" class="postal-code" placeholder="00270" />
+          </div>
+        </div>
+
+        <button class="continue-button">Continue</button>
+      </div>
+    </div>
+  </body>
+</html>
